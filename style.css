@@ -270,24 +270,33 @@ th {
 .machine-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 0.7fr;
-    gap: 15px;
+    gap: 20px;
     align-items: start;
-    margin-top: 12px;
+    margin-top: 25px;
 }
 
 .machine-grid section {
     margin: 0;
-    padding: 0;
+    padding: 15px;
     min-width: 0;
+    border: 1px solid #d5d5d5;
+    background-color: #ffffff;
+    border-radius: 4px;
 }
 
 .machine-grid h2 {
-    margin-top: 0;
-    margin-bottom: 8px;
+    background-color: #f2f4f6;
+    padding: 12px;
+    margin: -15px -15px 12px;
+    border-bottom: 1px solid #d5d5d5;
 }
 
 .machine-grid p {
     margin: 8px 0;
+}
+
+.machine-grid section>hr {
+    display: none;
 }
 
 .machine-grid table {
@@ -420,5 +429,39 @@ th {
 
     #handover-form button {
         width: 100%;
+    }
+}
+
+/* END - media queries */
+/* START - machine-intro styles */
+.machine-intro {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.machine-intro p {
+    flex: 1;
+}
+
+.machine-image {
+    width: 280px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+    .machine-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .machine-image {
+        width: 100%;
+        height: auto;
     }
 }
