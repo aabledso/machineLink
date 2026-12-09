@@ -27,12 +27,48 @@
         <section id="machines">
             <h2>Browse by Machine</h2>
             <hr>
-            <ul>
-                <li><a href="welder.html">Weld Cell 01</a></li>
-                <li><a href="press.html">Hydraulic Press 06</a></li>
-                <li><a href="conveyor.html">Conveyor 03</a></li>
-            </ul>
-            <p id="noResults" style="display: none;">No machines found matching your search.</p>
+            <div class="machine-directory">
+                <div class="machine-category">
+                    <h3>Welding Equipment</h3>
+                    <ul>
+                        <li><a href="welder.html">Weld Cell 01</a></li>
+                        <li><a href="welder12.html">Weld Cell 12</a></li>
+                    </ul>
+                </div>
+                <div class="machine-category">
+                    <h3>Hydraulic Equipment</h3>
+                    <ul>
+                        <li><a href="press.html">Hydraulic Press 06</a></li>
+                        <li><a href="press09.html">Hydraulic Press 09</a></li>
+                    </ul>
+                </div>
+                <div class="machine-category">
+                    <h3>Material Handling</h3>
+                    <ul>
+                        <li><a href="conveyor.html">Conveyor 03</a></li>
+                        <li><a href="conveyor07.html">Conveyor 07</a></li>
+                    </ul>
+                </div>
+                <div class="machine-category">
+                    <h3>Machining Equipment</h3>
+                    <ul>
+                        <li><a href="horizontal.html">CNC Horizontal Mill 04</a></li>
+                        <li><a href="vertical.html">CNC Vertical Mill 02</a></li>
+                    </ul>
+                </div>
+                <div class="machine-category">
+                    <h3>Inspection Equipment</h3>
+                    <ul>
+                        <li><a href="vision.html">Vision Inspection Station 03</a></li>
+                    </ul>
+                </div>
+                <div class="machine-category">
+                    <h3>Other Equipment</h3>
+                    <ul>
+                        <li><a href="washer.html">Parts Washer 02</a></li>
+                    </ul>
+                </div>
+                <p id="noResults" style="display: none;">No machines found matching your search.</p>
         </section>
         <section id="updates">
             <h2>Recent Updates</h2>
@@ -48,17 +84,26 @@
         const search = document.getElementById("machineSearch");
         const machineList = document.querySelectorAll("#machines li");
         const noResults = document.getElementById("noResults");
+        const categories = document.querySelectorAll(".machine-category");
 
         search.addEventListener("input", function () {
             const keyword = search.value.toLowerCase().trim();
             let matches = 0;
 
-            machineList.forEach(function(machine) {
+            machineList.forEach(function (machine) {
                 if (machine.textContent.toLowerCase().includes(keyword)) {
                     machine.style.display = "";
                     matches++;
                 } else {
                     machine.style.display = "none";
+                }
+            });
+            categories.forEach(function (category) {
+                const visible = category.querySelectorAll('li:not([style*="display: none"])');
+                if (visible.length > 0) {
+                    category.style.display = "";
+                } else {
+                    category.style.display = "none";
                 }
             });
             noResults.style.display = matches === 0 ? "block" : "none";
