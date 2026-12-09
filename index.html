@@ -15,7 +15,7 @@
         <nav>
             <a href="index.html">Home Page</a>
         </nav>
-        <input type="search" placeholder="Search MachineLink...">
+        <input type="search" id="machineSearch" placeholder="Search machines..." aria-label="Search machines">
     </header>
     <main>
         <h2>Welcome to MachineLink</h2>
@@ -32,6 +32,7 @@
                 <li><a href="press.html">Hydraulic Press 06</a></li>
                 <li><a href="conveyor.html">Conveyor 03</a></li>
             </ul>
+            <p id="noResults" style="display: none;">No machines found matching your search.</p>
         </section>
         <section id="updates">
             <h2>Recent Updates</h2>
@@ -43,6 +44,26 @@
             </ul>
         </section>
     </main>
+    <script>
+        const search = document.getElementById("machineSearch");
+        const machineList = document.querySelectorAll("#machines li");
+        const noResults = document.getElementById("noResults");
+
+        search.addEventListener("input", function () {
+            const keyword = search.value.toLowerCase().trim();
+            let matches = 0;
+
+            machineList.forEach(function(machine) {
+                if (machine.textContent.toLowerCase().includes(keyword)) {
+                    machine.style.display = "";
+                    matches++;
+                } else {
+                    machine.style.display = "none";
+                }
+            });
+            noResults.style.display = matches === 0 ? "block" : "none";
+        });
+    </script>
 </body>
 
 
