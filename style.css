@@ -565,3 +565,8 @@ th {
         height: auto;
     }
 }
+
+/* END - machine-intro styles */
+#machineSearch {
+    margin-left: auto;
+}

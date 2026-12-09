@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Mill 04</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-machine="cnc-horizontal-04">
+    <header>
+        <h1>MachineLink</h1>
+
+        <nav>
+            <a href="index.html">Home Page</a>
+        </nav>
+        <input type="search" placeholder="Search MachineLink...">
+    </header>
+    <main>
+
+        <div class="machine-intro">
+            <div class="machine-description">
+                <span class="machine-label">EQUIPMENT PROFILE</span>
+                <h2>Horizontal Mill 04</h2>
+
+                <p>
+                    Horizontal Mill 04 is a horizontal milling machine used for precision machining of metal components.
+                    The system utilizes a Siemens S7-1500 PLC to control spindle speed, feed rate, and tool positioning.
+                    It is equipped with a tool changer, coolant system, and safety interlocks to ensure efficient and
+                    safe operation.
+                </p>
+            </div>
+            <img src="images/horiz.jpg" alt="Horizontal Mill 04" class="machine-image">
+        </div>
+
+        <div class="machine-grid">
+            <section id="specifications">
+                <h2>Equipment Information</h2>
+                <hr>
+                <table>
+                    <tr>
+                        <th>Machine ID</th>
+                        <td>HM-04</td>
+                    </tr>
+                    <tr>
+                        <th>Manufacturer</th>
+                        <td>Makino</td>
+                    </tr>
+                    <tr>
+                        <th>Model</th>
+                        <td>a61nx</td>
+                    </tr>
+                    <tr>
+                        <th>Controller</th>
+                        <td>Siemens S7-1500</td>
+                    </tr>
+                    <tr>
+                        <th>Year of Manufacture</th>
+                        <td>2016</td>
+                    </tr>
+                </table>
+                <div class="machine-qr">
+                    <a href="qr-codes/horizontal-qr.png" target="_blank" rel="noopener">View / Print QR Code</a>
+                </div>
+            </section>
+            <section id="documentation">
+                <h2>Documentation</h2>
+                <hr>
+                <p>
+                    Technical documents and reference materials for Horizontal Mill 04.
+                </p>
+                <ul class="document-list">
+                    <li><a href="documents/conveyorman.pdf" target="_blank" rel="noopener">Conveyor Maintenance
+                            Manual
+
+                            <span class="file-type">PDF</span>
+                        </a>
+                        <p> Maintenance and installation procedures.</p>
+                    </li>
+                    <li><a href="#">Mechanical Drawings</a>
+                        <p> Conveyor assembly and drive components.</p>
+                    </li>
+                    <li><a href="#">PLC Program Backup</a>
+                        <p> Siemens S7-1500 control program.</p>
+                    </li>
+                </ul>
+            </section>
+            <section id="issues">
+                <h2>Recurring Issues</h2>
+                <hr>
+                <p>
+                    Common equipment problems encountered with Horizontal Mill 04 and their resolutions.
+                </p>
+                <table>
+                    <tr>
+                        <th>Issue</th>
+                        <th>Resolution</th>
+                        <th>Countermeasure</th>
+                    </tr>
+                    <tr>
+                        <td>Automatic tool change failure</td>
+                        <td>Inspect tool magazine and changer mechanism</td>
+                        <td>Review tool change logs</td>
+                    </tr>
+                    <tr>
+                        <td>Spindle orientation issue</td>
+                        <td>Check spindle alignment and adjust as needed</td>
+                        <td>Review spindle alignment procedures</td>
+                    </tr>
+                    <tr>
+                        <td>Coolant system malfunction</td>
+                        <td>Inspect coolant pump and lines for blockages</td>
+                        <td>Review coolant maintenance schedule</td>
+                    </tr>
+                    <tr>
+                        <td>Axis servo alarm</td>
+                        <td>Check servo motor connections and parameters</td>
+                        <td>Review servo maintenance logs</td>
+                    </tr>
+                </table>
+            </section>
+            <section id="parts">
+                <h2>Spare Parts</h2>
+                <hr>
+                <p>
+                    Replacement parts and storage locations for Horizontal Mill 04.
+                </p>
+                <table>
+                    <tr>
+                        <th>Part Name</th>
+                        <th>Part Number</th>
+                        <th>Storage Location</th>
+                        <th>Availability</th>
+                    </tr>
+                    <tr>
+                        <td>Spindle encoder</td>
+                        <td>HM04-001</td>
+                        <td>Storage Room A, Shelf 1</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Power Supply</td>
+                        <td>HM04-002</td>
+                        <td>Storage Room A, Shelf 4</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Proximity Switch</td>
+                        <td>HM04-003</td>
+                        <td>Storage Room D, Shelf 1</td>
+                        <td>Out of Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Motor Contactor</td>
+                        <td>HM04-004</td>
+                        <td>Storage Room B, Shelf 1</td>
+                        <td>In Stock</td>
+                    </tr>
+                </table>
+            </section>
+            <section id="handover">
+                <h2>Shift Handover</h2>
+                <hr>
+                <p>
+                    Use this section to share maintenance updates, unresolved issues, and important notes with the next
+                    shift. This ensures continuity and effective communication between shifts.
+                </p>
+                <div id="login-section">
+                    <p>
+                        Sign in to post a handover note.
+                    </p>
+                    <button id="github-login" type="button">Sign in with GitHub</button>
+                </div>
+                <div id="user-section" hidden>
+                    <p id="user-info"></p>
+                    <button id="logout" type="button">Sign out</button>
+                </div>
+                <h3>Handover Discussion</h3>
+                <div id="handover-messages">
+                    <p>Loading handover notes...</p>
+                </div>
+                <form id="handover-form" hidden>
+                    <label for="technician-name">Your Name:</label>
+                    <input type="text" id="technician-name" required maxlength="50">
+                    <label for="handover-message">Message:</label>
+                    <textarea id="handover-message" rows="3" required maxlength="1000"
+                        placeholder="Write a handover message..."></textarea>
+
+                    <button type="submit">Post Message</button>
+
+        </div>
+
+
+        </section>
+        </div>
+    </main>
+    <script type="module" src="handover.js"></script>
+
+</body>
+
+</html>
