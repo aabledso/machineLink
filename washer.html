@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parts Washer 02</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-machine="parts-washer-02">
+    <header>
+        <h1>MachineLink</h1>
+
+        <nav>
+            <a href="index.html">Home Page</a>
+        </nav>
+
+    </header>
+    <main>
+
+        <div class="machine-intro">
+            <div class="machine-description">
+                <span class="machine-label">EQUIPMENT PROFILE</span>
+                <h2>Parts Washer 02</h2>
+
+                <p>
+                    Parts Washer 02 an automated industrial cleaning system used to remove contaminants from machined
+                    components. The system utilizes a rotary basket, high-pressure spray nozzles, and a PLC to control
+                    cleaning cycles and fluid management.
+                </p>
+            </div>
+            <img src="images/wash.jpg" alt="Parts Washer 02" class="machine-image">
+        </div>
+
+        <div class="machine-grid">
+            <section id="specifications">
+                <h2>Equipment Information</h2>
+                <hr>
+                <table>
+                    <tr>
+                        <th>Machine ID</th>
+                        <td>PW-02</td>
+                    </tr>
+                    <tr>
+                        <th>Manufacturer</th>
+                        <td>JENFAB</td>
+                    </tr>
+                    <tr>
+                        <th>Model</th>
+                        <td>Rotary Basket Washer</td>
+                    </tr>
+                    <tr>
+                        <th>Controller</th>
+                        <td>Siemens S7-1500</td>
+                    </tr>
+                    <tr>
+                        <th>Year of Manufacture</th>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <th>Cleaning Fluid</th>
+                        <td>Alkaline Detergent</td>
+                    </tr>
+                    <tr>
+                        <th>Fluid Capacity</th>
+                        <td>200 liters</td>
+                    </tr>
+                    <tr>
+                        <th>Cycle Time</th>
+                        <td>5 minutes</td>
+                    </tr>
+                </table>
+                <div class="machine-qr">
+                    <a href="qr-codes/washer-qr.png" target="_blank" rel="noopener">View / Print QR Code</a>
+                </div>
+            </section>
+            <section id="documentation">
+                <h2>Documentation</h2>
+                <hr>
+                <p>
+                    Technical documents and reference materials for Parts Washer 02.
+                </p>
+                <ul class="document-list">
+                    <li><a href="documents/jenfab.pdf" target="_blank" rel="noopener">Washer Maintenance
+                            Manual
+
+                            <span class="file-type">PDF</span>
+                        </a>
+                        <p> Maintenance and installation procedures.</p>
+                    </li>
+                    <li><a href="#">Mechanical Drawings</a>
+                        <p> Conveyor assembly and drive components.</p>
+                    </li>
+                    <li><a href="#">PLC Program Backup</a>
+                        <p> Siemens S7-1500 control program.</p>
+                    </li>
+                </ul>
+            </section>
+            <section id="issues">
+                <h2>Recurring Issues</h2>
+                <hr>
+                <p>
+                    Common equipment problems encountered with Parts Washer 02 and their resolutions.
+                </p>
+                <table>
+                    <tr>
+                        <th>Issue</th>
+                        <th>Resolution</th>
+                        <th>Countermeasure</th>
+                    </tr>
+                    <tr>
+                        <td>Low Wash Pressure</td>
+                        <td>Adjust cleaning parameters and fluid pressure</td>
+                        <td>Review cleaning procedures</td>
+                    </tr>
+                    <tr>
+                        <td>Water temperature below setpoint</td>
+                        <td>Adjust heating elements and temperature controls</td>
+                        <td>Review heating procedures</td>
+                    </tr>
+                    <tr>
+                        <td>Low tank level</td>
+                        <td>Refill fluid reservoir</td>
+                        <td>Review fluid management procedures</td>
+                    </tr>
+                </table>
+            </section>
+            <section id="parts">
+                <h2>Spare Parts</h2>
+                <hr>
+                <p>
+                    Replacement parts and storage locations for Parts Washer 02.
+                </p>
+                <table>
+                    <tr>
+                        <th>Part Name</th>
+                        <th>Part Number</th>
+                        <th>Storage Location</th>
+                        <th>Availability</th>
+                    </tr>
+                    <tr>
+                        <td>Wash Nozzle</td>
+                        <td>PW02-001</td>
+                        <td>Storage Room D, Shelf 2</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Heating Element</td>
+                        <td>PW02-002</td>
+                        <td>Storage Room D, Shelf 1</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Filter bag</td>
+                        <td>PW02-003</td>
+                        <td>Storage Room A, Shelf 3</td>
+                        <td>In Stock</td>
+                    </tr>
+                </table>
+            </section>
+            <section id="handover">
+                <h2>Shift Handover</h2>
+                <hr>
+                <p>
+                    Use this section to share maintenance updates, unresolved issues, and important notes with the next
+                    shift. This ensures continuity and effective communication between shifts.
+                </p>
+                <div id="login-section">
+                    <p>
+                        Sign in to post a handover note.
+                    </p>
+                    <button id="github-login" type="button">Sign in with GitHub</button>
+                </div>
+                <div id="user-section" hidden>
+                    <p id="user-info"></p>
+                    <button id="logout" type="button">Sign out</button>
+                </div>
+                <h3>Handover Discussion</h3>
+                <div id="handover-messages">
+                    <p>Loading handover notes...</p>
+                </div>
+                <form id="handover-form" hidden>
+                    <label for="technician-name">Your Name:</label>
+                    <input type="text" id="technician-name" required maxlength="50">
+                    <label for="handover-message">Message:</label>
+                    <textarea id="handover-message" rows="3" required maxlength="1000"
+                        placeholder="Write a handover message..."></textarea>
+
+                    <button type="submit">Post Message</button>
+
+        </div>
+
+
+        </section>
+        </div>
+    </main>
+    <script type="module" src="handover.js"></script>
+
+</body>
+
+</html>
